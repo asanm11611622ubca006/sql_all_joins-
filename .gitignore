@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
